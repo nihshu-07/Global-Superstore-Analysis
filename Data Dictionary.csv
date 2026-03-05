@@ -1,0 +1,28 @@
+Column Name,Data Type,Description,Business Meaning
+Category,str,The category of products sold in the superstore,Revenue by category
+City,str,The city where the order was placed,Regional sales trends
+Country,str,The country in which the superstore is located,Geographic analysis
+Customer.ID,str,A unique identifier for each customer,Used for customer segmentation
+Customer.Name,str,The name of the customer who placed the order.,For reference
+Discount,float64,The discount applied to the order,Margin impact analysis
+Market,str,The market or region where the superstore operates,Track regional profitability
+è®°å½•æ•°,int64,An unknown or unspecified column,Unknown
+Order.Date,str,The date when the order was placed,Used for time trend analysis
+Order.ID,str,A unique identifier for each order.,Used to track
+Order.Priority,str,The priority level of the order,Reduce delay risk for critical clients
+Product.ID,str, A unique identifier for each product,Product level analysis
+Product.Name,str,The name of the product,Reporting
+Profit,float64,The profit generated from the order,Profitability KPI
+Quantity,int64,The quantity of products ordered,Volume analysis
+Region,str,The region where the order was placed,KPI comparison
+Row.ID,int64,A unique identifier for each row in the dataset.,Identify duplicates
+Sales,int64,The total sales amount for the order.,Revenue KPI
+Segment,str,"The customer segment (e.g., consumer, corporate, or home office)",Used for segmentation analysis
+Ship.Date,str,The date when the order was shipped,Used to calculate shipping delay
+Ship.Mode,str,The shipping mode used for the order,Helps analyze logistics efficiency
+Shipping.Cost,float64,The cost of shipping for the order,Calculate net profit margin
+State,str,The state or region within the country,Regional performance tracking
+Sub.Category,str,The sub-category of products within the main category,Profitability analysis
+Year,int64,The year in which the order was placed,Trend analysis
+Market2,str,Another column related to market information,Simplifying global reporting
+weeknum,int64,The week number when the order was placed.,Weekly sales trend analysis
